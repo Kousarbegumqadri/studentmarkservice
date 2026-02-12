@@ -12,7 +12,8 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git branch: 'main', url: 'https://github.com/Kousarbegumqadri/studentmarkservice.git'
+                 git branch: 'main',
+                    url: 'https://github.com/Kousarbegumqadri/studentmarkservice.git'
             }
         }
         stage('Build') {
